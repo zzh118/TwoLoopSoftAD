@@ -10,20 +10,20 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[     14608,        389]
-NotebookOptionsPosition[     13809,        366]
-NotebookOutlinePosition[     14215,        383]
-CellTagsIndexPosition[     14172,        380]
+NotebookDataLength[     14576,        389]
+NotebookOptionsPosition[     13776,        366]
+NotebookOutlinePosition[     14183,        383]
+CellTagsIndexPosition[     14140,        380]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
 Notebook[{
 Cell[BoxData[
- RowBox[{"Import", "[", 
-  "\"\</Users/zzh118/Desktop/threeloopwebs/TwoLoopWeb2RegCanonicalForm.mx\>\"\
-", "]"}]], "Input",
- CellChangeTimes->{{3.966703880883041*^9, 3.966703899803708*^9}},
- CellLabel->"In[1]:=",ExpressionUUID->"6af02e3a-2bd4-411f-aa7c-fa3e43f0d373"],
+ RowBox[{"Import", "[", "\"\<TwoLoopWeb2RegCanonicalForm.mx\>\"", 
+  "]"}]], "Input",
+ CellChangeTimes->{{3.966703880883041*^9, 3.966703899803708*^9}, 
+   3.966766523130394*^9},ExpressionUUID->"6af02e3a-2bd4-411f-aa7c-\
+fa3e43f0d373"],
 
 Cell[CellGroupData[{
 
@@ -365,7 +365,7 @@ Cell[BoxData[
 }, Open  ]]
 },
 WindowSize->{808, 911},
-WindowMargins->{{43, Automatic}, {Automatic, 0}},
+WindowMargins->{{38, Automatic}, {25, Automatic}},
 FrontEndVersion->"12.3 for Mac OS X x86 (64-bit) \
 (2021\:5e746\:670819\:65e5)",
 StyleDefinitions->"Default.nb",
@@ -382,18 +382,16 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[558, 20, 281, 5, 44, "Input",ExpressionUUID->"6af02e3a-2bd4-411f-aa7c-fa3e43f0d373"],
+Cell[558, 20, 248, 5, 44, "Input",ExpressionUUID->"6af02e3a-2bd4-411f-aa7c-fa3e43f0d373"],
 Cell[CellGroupData[{
-Cell[864, 29, 485, 12, 30, "Input",ExpressionUUID->"429e8f84-bdc3-41be-951b-d7e8b584179d"],
-Cell[1352, 43, 410, 10, 34, "Output",ExpressionUUID->"cb3a65f8-5c87-4187-baa7-eeedeaedcc6c"]
+Cell[831, 29, 485, 12, 30, "Input",ExpressionUUID->"429e8f84-bdc3-41be-951b-d7e8b584179d"],
+Cell[1319, 43, 410, 10, 34, "Output",ExpressionUUID->"cb3a65f8-5c87-4187-baa7-eeedeaedcc6c"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[1799, 58, 809, 19, 88, "Input",ExpressionUUID->"856d0381-e6cc-4a6a-a084-8e7de365c44d"],
-Cell[2611, 79, 11182, 284, 958, "Output",ExpressionUUID->"b122cd28-ff5a-4ece-ad03-7fff05996873"]
+Cell[1766, 58, 809, 19, 88, "Input",ExpressionUUID->"856d0381-e6cc-4a6a-a084-8e7de365c44d"],
+Cell[2578, 79, 11182, 284, 958, "Output",ExpressionUUID->"b122cd28-ff5a-4ece-ad03-7fff05996873"]
 }, Open  ]]
 }
 ]
 *)
-
-(* End of internal cache information *)
 
