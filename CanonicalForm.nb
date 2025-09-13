@@ -1,0 +1,399 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 12.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     14608,        389]
+NotebookOptionsPosition[     13809,        366]
+NotebookOutlinePosition[     14215,        383]
+CellTagsIndexPosition[     14172,        380]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[
+ RowBox[{"Import", "[", 
+  "\"\</Users/zzh118/Desktop/threeloopwebs/TwoLoopWeb2RegCanonicalForm.mx\>\"\
+", "]"}]], "Input",
+ CellChangeTimes->{{3.966703880883041*^9, 3.966703899803708*^9}},
+ CellLabel->"In[1]:=",ExpressionUUID->"6af02e3a-2bd4-411f-aa7c-fa3e43f0d373"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"alpha2RegHH", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"The", " ", "variabel", " ", "a12", " ", "is", " ", 
+     SubscriptBox["\[Alpha]", "IJ"]}], ",", " ", 
+    RowBox[{"and", " ", "z123", " ", "is", " ", 
+     RowBox[{
+      SubscriptBox["y", "IJk"], "."}]}]}], "*)"}]}]], "Input",
+ CellChangeTimes->{{3.966703906396553*^9, 3.966703908054514*^9}, {
+  3.9667651669288063`*^9, 
+  3.966765209495061*^9}},ExpressionUUID->"429e8f84-bdc3-41be-951b-\
+d7e8b584179d"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"1", "+", "a12"}], ",", "a12", ",", 
+   RowBox[{"1", "-", "a12"}], ",", 
+   RowBox[{"a12", "+", "z123"}], ",", 
+   RowBox[{"1", "+", 
+    RowBox[{"a12", " ", "z123"}]}], ",", 
+   RowBox[{"1", "+", "z123"}], ",", "z123"}], "}"}]], "Output",
+ CellChangeTimes->{3.966703908387507*^9},
+ CellLabel->"Out[2]=",ExpressionUUID->"cb3a65f8-5c87-4187-baa7-eeedeaedcc6c"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"Table", "[", 
+   RowBox[{
+    RowBox[{"MatrixForm", "[", 
+     RowBox[{"dlog2RegHH", "[", 
+      RowBox[{"[", "i", "]"}], "]"}], "]"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"i", ",", "1", ",", 
+      RowBox[{"Length", "[", "alpha2RegHH", "]"}]}], "}"}]}], "]"}], 
+  RowBox[{"(*", 
+   RowBox[{
+   "The", " ", "matrices", " ", "follow", " ", "the", " ", "same", " ", 
+    "order", " ", "of", " ", "the", " ", "alphbet", " ", "given", " ", "by", 
+    " ", "``alpha2RegHH", "\"\<.\>"}], "*)"}]}]], "Input",
+ CellChangeTimes->{{3.966703913326688*^9, 3.9667039229105873`*^9}, {
+  3.9667041437264*^9, 3.966704147782527*^9}, {3.966705280704784*^9, 
+  3.966705314846764*^9}, {3.966765216379793*^9, 
+  3.9667652580969057`*^9}},ExpressionUUID->"856d0381-e6cc-4a6a-a084-\
+8e7de365c44d"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   TagBox[
+    RowBox[{"(", "\[NoBreak]", GridBox[{
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "2", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", 
+        FractionBox["1", "2"], "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "2", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "2", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"}
+      },
+      GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Baseline}}},
+      GridBoxSpacings->{"Columns" -> {
+          Offset[0.27999999999999997`], {
+           Offset[0.7]}, 
+          Offset[0.27999999999999997`]}, "Rows" -> {
+          Offset[0.2], {
+           Offset[0.4]}, 
+          Offset[0.2]}}], "\[NoBreak]", ")"}],
+    Function[BoxForm`e$, 
+     MatrixForm[BoxForm`e$]]], ",", 
+   TagBox[
+    RowBox[{"(", "\[NoBreak]", GridBox[{
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {
+        RowBox[{"-", 
+         FractionBox["128", "3"]}], "0", "1", 
+        RowBox[{"-", "4"}], "0", "0", "0", "0", "0", "0", "0"},
+       {
+        RowBox[{"-", 
+         FractionBox["32", "3"]}], "0", 
+        RowBox[{"-", 
+         FractionBox["1", "2"]}], "0", "0", "0", "0", "0", "0", "0", "0"},
+       {
+        RowBox[{"-", 
+         FractionBox["56", "3"]}], 
+        FractionBox["1", "4"], 
+        FractionBox["3", "4"], 
+        RowBox[{"-", "3"}], 
+        RowBox[{"-", "2"}], "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", 
+        RowBox[{"-", "2"}], "0", "0", "0"},
+       {"4", "0", 
+        FractionBox["3", "8"], "0", "0", "0", "0", 
+        RowBox[{"-", "1"}], "0", "1", "1"},
+       {"8", "0", 
+        RowBox[{"-", 
+         FractionBox["3", "8"]}], 
+        FractionBox["3", "2"], "1", 
+        RowBox[{"-", "2"}], 
+        FractionBox["16", "3"], "0", "1", "0", 
+        RowBox[{"-", "1"}]},
+       {"4", "0", 
+        FractionBox["3", "8"], "0", 
+        RowBox[{"-", "1"}], "0", "0", 
+        RowBox[{"-", "1"}], "1", 
+        RowBox[{"-", "1"}], "0"}
+      },
+      GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Baseline}}},
+      GridBoxSpacings->{"Columns" -> {
+          Offset[0.27999999999999997`], {
+           Offset[0.7]}, 
+          Offset[0.27999999999999997`]}, "Rows" -> {
+          Offset[0.2], {
+           Offset[0.4]}, 
+          Offset[0.2]}}], "\[NoBreak]", ")"}],
+    Function[BoxForm`e$, 
+     MatrixForm[BoxForm`e$]]], ",", 
+   TagBox[
+    RowBox[{"(", "\[NoBreak]", GridBox[{
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", 
+        RowBox[{"-", "2"}], "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", 
+        RowBox[{"-", "2"}], "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "2", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {
+        FractionBox["104", "3"], 
+        RowBox[{"-", 
+         FractionBox["1", "4"]}], 
+        RowBox[{"-", 
+         FractionBox["3", "4"]}], "3", "0", "0", 
+        RowBox[{"-", 
+         FractionBox["16", "3"]}], 
+        RowBox[{"-", "2"}], "4", "0", "4"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", 
+        RowBox[{"-", "2"}], "0", "0", "0", "0", 
+        RowBox[{"-", "2"}], "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"}
+      },
+      GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Baseline}}},
+      GridBoxSpacings->{"Columns" -> {
+          Offset[0.27999999999999997`], {
+           Offset[0.7]}, 
+          Offset[0.27999999999999997`]}, "Rows" -> {
+          Offset[0.2], {
+           Offset[0.4]}, 
+          Offset[0.2]}}], "\[NoBreak]", ")"}],
+    Function[BoxForm`e$, 
+     MatrixForm[BoxForm`e$]]], ",", 
+   TagBox[
+    RowBox[{"(", "\[NoBreak]", GridBox[{
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {
+        RowBox[{"-", 
+         FractionBox["52", "3"]}], 
+        FractionBox["1", "8"], 
+        FractionBox["3", "8"], 
+        RowBox[{"-", 
+         FractionBox["3", "2"]}], 
+        RowBox[{"-", "1"}], "0", 
+        FractionBox["8", "3"], "3", 
+        RowBox[{"-", "2"}], 
+        RowBox[{"-", "2"}], 
+        RowBox[{"-", "2"}]},
+       {
+        RowBox[{"-", "4"}], "0", "0", "0", "0", "0", "0", "1", "0", 
+        RowBox[{"-", "1"}], 
+        RowBox[{"-", "1"}]},
+       {
+        RowBox[{"-", 
+         FractionBox["28", "3"]}], 
+        FractionBox["1", "8"], 
+        FractionBox["3", "8"], 
+        RowBox[{"-", 
+         FractionBox["3", "2"]}], "0", "0", 
+        FractionBox["8", "3"], "1", 
+        RowBox[{"-", "1"}], "0", 
+        RowBox[{"-", "1"}]},
+       {
+        RowBox[{"-", "4"}], "0", "0", "0", 
+        RowBox[{"-", "1"}], "0", "0", "1", 
+        RowBox[{"-", "1"}], 
+        RowBox[{"-", "1"}], "0"}
+      },
+      GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Baseline}}},
+      GridBoxSpacings->{"Columns" -> {
+          Offset[0.27999999999999997`], {
+           Offset[0.7]}, 
+          Offset[0.27999999999999997`]}, "Rows" -> {
+          Offset[0.2], {
+           Offset[0.4]}, 
+          Offset[0.2]}}], "\[NoBreak]", ")"}],
+    Function[BoxForm`e$, 
+     MatrixForm[BoxForm`e$]]], ",", 
+   TagBox[
+    RowBox[{"(", "\[NoBreak]", GridBox[{
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {
+        RowBox[{"-", 
+         FractionBox["52", "3"]}], 
+        FractionBox["1", "8"], 
+        FractionBox["3", "8"], 
+        RowBox[{"-", 
+         FractionBox["3", "2"]}], "1", "0", 
+        FractionBox["8", "3"], "3", 
+        RowBox[{"-", "2"}], "2", 
+        RowBox[{"-", "2"}]},
+       {
+        RowBox[{"-", "4"}], "0", "0", "0", "0", "0", "0", "1", "0", "1", 
+        RowBox[{"-", "1"}]},
+       {
+        FractionBox["28", "3"], 
+        RowBox[{"-", 
+         FractionBox["1", "8"]}], 
+        RowBox[{"-", 
+         FractionBox["3", "8"]}], 
+        FractionBox["3", "2"], "0", "0", 
+        RowBox[{"-", 
+         FractionBox["8", "3"]}], 
+        RowBox[{"-", "1"}], "1", "0", "1"},
+       {
+        RowBox[{"-", "4"}], "0", "0", "0", "1", "0", "0", "1", 
+        RowBox[{"-", "1"}], "1", "0"}
+      },
+      GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Baseline}}},
+      GridBoxSpacings->{"Columns" -> {
+          Offset[0.27999999999999997`], {
+           Offset[0.7]}, 
+          Offset[0.27999999999999997`]}, "Rows" -> {
+          Offset[0.2], {
+           Offset[0.4]}, 
+          Offset[0.2]}}], "\[NoBreak]", ")"}],
+    Function[BoxForm`e$, 
+     MatrixForm[BoxForm`e$]]], ",", 
+   TagBox[
+    RowBox[{"(", "\[NoBreak]", GridBox[{
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {
+        FractionBox["8", "3"], 
+        RowBox[{"-", 
+         FractionBox["1", "4"]}], "0", "0", "0", "0", 
+        RowBox[{"-", 
+         FractionBox["16", "3"]}], "0", "0", "0", "0"},
+       {"1", 
+        RowBox[{"-", 
+         FractionBox["3", "32"]}], "0", "0", "0", "0", 
+        RowBox[{"-", "2"}], "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", 
+        RowBox[{"-", "6"}], "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", 
+        RowBox[{"-", "2"}], "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", 
+        RowBox[{"-", "2"}], "0", "0", "0"}
+      },
+      GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Baseline}}},
+      GridBoxSpacings->{"Columns" -> {
+          Offset[0.27999999999999997`], {
+           Offset[0.7]}, 
+          Offset[0.27999999999999997`]}, "Rows" -> {
+          Offset[0.2], {
+           Offset[0.4]}, 
+          Offset[0.2]}}], "\[NoBreak]", ")"}],
+    Function[BoxForm`e$, 
+     MatrixForm[BoxForm`e$]]], ",", 
+   TagBox[
+    RowBox[{"(", "\[NoBreak]", GridBox[{
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "2", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", 
+        FractionBox["3", "4"], 
+        RowBox[{"-", "1"}], "0", "0", "0", "0"},
+       {"16", "0", 
+        RowBox[{"-", 
+         FractionBox["3", "8"]}], 
+        FractionBox["3", "2"], "0", 
+        RowBox[{"-", "2"}], 
+        FractionBox["8", "3"], "0", "4", "0", "0"},
+       {"8", "0", "0", "0", "0", "0", 
+        FractionBox["8", "3"], "0", "0", "0", "0"},
+       {"0", "0", 
+        RowBox[{"-", 
+         FractionBox["3", "8"]}], "0", "0", "0", "0", "0", "0", "0", "0"},
+       {"0", "0", "0", "0", "0", "0", 
+        RowBox[{"-", 
+         FractionBox["8", "3"]}], "0", "2", "0", "0"}
+      },
+      GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Baseline}}},
+      GridBoxSpacings->{"Columns" -> {
+          Offset[0.27999999999999997`], {
+           Offset[0.7]}, 
+          Offset[0.27999999999999997`]}, "Rows" -> {
+          Offset[0.2], {
+           Offset[0.4]}, 
+          Offset[0.2]}}], "\[NoBreak]", ")"}],
+    Function[BoxForm`e$, 
+     MatrixForm[BoxForm`e$]]]}], "}"}]], "Output",
+ CellChangeTimes->{3.966703923147751*^9, 3.96670414805966*^9, 
+  3.966705315340294*^9},
+ CellLabel->"Out[5]=",ExpressionUUID->"b122cd28-ff5a-4ece-ad03-7fff05996873"]
+}, Open  ]]
+},
+WindowSize->{808, 911},
+WindowMargins->{{43, Automatic}, {Automatic, 0}},
+FrontEndVersion->"12.3 for Mac OS X x86 (64-bit) \
+(2021\:5e746\:670819\:65e5)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"408d2968-aaaf-4363-907c-51b91e2b15f4"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[558, 20, 281, 5, 44, "Input",ExpressionUUID->"6af02e3a-2bd4-411f-aa7c-fa3e43f0d373"],
+Cell[CellGroupData[{
+Cell[864, 29, 485, 12, 30, "Input",ExpressionUUID->"429e8f84-bdc3-41be-951b-d7e8b584179d"],
+Cell[1352, 43, 410, 10, 34, "Output",ExpressionUUID->"cb3a65f8-5c87-4187-baa7-eeedeaedcc6c"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1799, 58, 809, 19, 88, "Input",ExpressionUUID->"856d0381-e6cc-4a6a-a084-8e7de365c44d"],
+Cell[2611, 79, 11182, 284, 958, "Output",ExpressionUUID->"b122cd28-ff5a-4ece-ad03-7fff05996873"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+
